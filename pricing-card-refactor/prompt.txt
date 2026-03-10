@@ -1,0 +1,11 @@
+Fix the layout bugs in this pricing card HTML and CSS.
+
+Correct syntax errors such as the incorrect box-shadow property
+and the unclosed h2 tag.
+
+Improve the layout and styling of the pricing card.
+
+Then refactor the code into a reusable pricing card component
+that can support multiple cards with title, price, and features.
+
+Make the layout responsive and center the cards on the page.
